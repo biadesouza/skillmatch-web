@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillMatch Web - Vagas Front-End Júnior</title>
+  <meta name="description" content="Compare suas habilidades com vagas front-end júnior e veja o que estudar.">
+  <link rel="stylesheet" href="./assets/styles/index.style.css">
+</head>
+<body>
+  <header>
+    <img src="./assets/img/logo.svg" alt="Logo SkillMatch">
+    <h1>SkillMatch Web</h1>
+    <nav>
+      <a href="#perfil">Perfil</a>
+      <a href="#resultados">Vagas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="perfil">
+      <h2>Seu perfil</h2>
+      <form id="form-perfil">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+
+        <label for="area">Área de interesse:</label>
+        <input type="text" id="area" name="area" required placeholder="Ex: Front-End Júnior">
+
+        <fieldset>
+          <legend>Habilidades que você domina:</legend>
+          <label><input type="checkbox" name="habs" value="HTML"> HTML</label>
+          <label><input type="checkbox" name="habs" value="CSS"> CSS</label>
+          <label><input type="checkbox" name="habs" value="JavaScript"> JavaScript</label>
+          <label><input type="checkbox" name="habs" value="Flexbox"> Flexbox</label>
+          <label><input type="checkbox" name="habs" value="Git"> Git</label>
+          <label><input type="checkbox" name="habs" value="Acessibilidade"> Acessibilidade</label>
+        </fieldset>
+
+        <label for="experiencia">Tempo de experiência (anos):</label>
+        <input type="number" id="experiencia" name="experiencia" min="0" max="10" step="0.5" value="0" required>
+
+        <p id="form-erro" role="alert" hidden></p>
+        <button type="submit">Analisar compatibilidade</button>
+      </form>
+    </section>
+
+    <section id="resultados">
+      <h2>Vagas e compatibilidade</h2>
+      <p id="status-vagas">Preencha o perfil e clique em Analisar.</p>
+      <div id="melhor-vaga"></div>
+      <div id="cards-vagas"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SkillMatch Web - Módulo 01</p>
+  </footer>
+
+  <script type="module" src="./assets/scripts/main.js"></script>
+</body>
+</html>
