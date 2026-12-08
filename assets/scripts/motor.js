@@ -1,4 +1,4 @@
-class Vaga {
+export class Vaga {
   constructor(id, empresa, cargo, requisitos, salario, modalidade) {
     this.id = id;
     this.empresa = empresa;
@@ -27,7 +27,7 @@ class Vaga {
     if (percentual >= 80) {
       classificacao = "Alta compatibilidade";
     } else if (percentual >= 50) {
-      classificacao = "Média compatibilidade";
+      classificacao = "Media compatibilidade";
     } else {
       classificacao = "Baixa compatibilidade";
     }
@@ -40,7 +40,7 @@ class Vaga {
   }
 }
 
-class VagaFrontEnd extends Vaga {
+export class VagaFrontEnd extends Vaga {
   constructor(id, empresa, cargo, requisitos, salario, modalidade, stack) {
     super(id, empresa, cargo, requisitos, salario, modalidade);
     this.stack = stack;
@@ -51,18 +51,45 @@ class VagaFrontEnd extends Vaga {
   }
 }
 
-function analisarVagas(vagas, funcaoAnalise) {
+export function analisarVagas(vagas, funcaoAnalise) {
   const resultados = vagas.map(function(vaga) {
     return funcaoAnalise(vaga);
   });
   return resultados;
 }
 
-function criarContadorAnalises() {
+export function criarContadorAnalises() {
   let total = 0;
   function contar() {
     total = total + 1;
     return total;
   }
   return contar;
+}
+
+export function gerarRecomendacao(resultados) {
+  const todas = [];
+  for (let i = 0; i < resultados.length; i++) {
+    for (let j = 0; j < resultados[i].faltantes.length; j++) {
+      todas.push(resultados[i].faltantes[j]);
+    }
+  }
+  if (todas.length === 0) {
+    return "Voce já cobre todas as vagas!";
+  }
+  let top = todas[0];
+  let max = 0;
+  for (let k = 0; k < todas.length; k++) {
+    let cont = 0;
+    for (let m = 0; m < todas.length; m++) {
+      if (todas[m] === todas[k]) {
+        cont = cont + 1;
+      }
+    }
+    if (cont > max) {
+      max = cont;
+      top = todas[k];
+    }
+  }
+  return "Prioridade: estudar " + top;
 }
