@@ -8,6 +8,19 @@ header {
   background: #1F4E78;
   color: white;
   padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+nav {
+  background: white;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
 }
 
 main {
@@ -57,11 +70,17 @@ input:focus-visible {
   font-weight: bold;
 }
 
+#melhor-vaga {
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
 footer {
   background: #1F4E78;
   color: white;
   padding: 1rem;
   margin-top: 2rem;
+  text-align: center;
 }
 
 @media (min-width: 600px) {
