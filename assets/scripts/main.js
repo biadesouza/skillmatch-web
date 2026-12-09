@@ -39,7 +39,7 @@ form.addEventListener("submit", function(evento) {
       return;
     }
     const vagas = vagasJson.map(function(v) {
-      return new VagaFrontEnd(v.id, v.empresa, v.cargo, v.requisitos, v.salario, v.modalidade, v.stack);
+      return new VagaFrontEnd(v.id, v.empresa, v.cargo, v.requisitos, v.salario, v.modalidade, "Front-End");
     });
     const resultados = analisarVagas(vagas, function(vaga) {
       const c = vaga.calcularCompatibilidade(habilidades);
