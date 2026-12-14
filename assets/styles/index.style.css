@@ -94,4 +94,8 @@ footer {
   #cards-vagas {
     gap: 1.5rem;
   }
+.logo {
+  margin: 0;
+  line-height: 0;
+}
 }
