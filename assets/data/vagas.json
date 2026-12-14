@@ -5,7 +5,8 @@
     "cargo": "Front-End Júnior",
     "requisitos": ["HTML", "CSS", "JavaScript", "Git"],
     "salario": "R$ 2.500",
-    "modalidade": "Remoto"
+    "modalidade": "Remoto",
+    "experienciaMinima": 1
   },
   {
     "id": 2,
@@ -13,7 +14,8 @@
     "cargo": "Front-End Júnior",
     "requisitos": ["HTML", "CSS", "Flexbox", "Acessibilidade"],
     "salario": "R$ 2.800",
-    "modalidade": "Híbrido"
+    "modalidade": "Híbrido",
+    "experienciaMinima": 1
   },
   {
     "id": 3,
@@ -21,7 +23,8 @@
     "cargo": "Desenvolvedor Front-End Júnior",
     "requisitos": ["HTML", "JavaScript", "Git", "Acessibilidade"],
     "salario": "R$ 3.000",
-    "modalidade": "Presencial"
+    "modalidade": "Presencial",
+    "experienciaMinima": 1
   },
   {
     "id": 4,
@@ -29,6 +32,7 @@
     "cargo": "Estagiário Front-End",
     "requisitos": ["HTML", "CSS", "JavaScript", "Flexbox", "Git"],
     "salario": "Bolsa R$ 1.500",
-    "modalidade": "Remoto"
+    "modalidade": "Remoto",
+    "experienciaMinima": 0
   }
 ]
