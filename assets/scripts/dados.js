@@ -4,7 +4,7 @@ export async function carregarVagas() {
   try {
     const resposta = await fetch("./assets/data/vagas.json");
     if (!resposta.ok) {
-      status.textContent = "Erro ao carregar vagas. Tente recarregar a pagina.";
+      status.textContent = "Erro ao carregar vagas. Tente recarregar a página.";
       return null;
     }
     const vagas = await resposta.json();
@@ -14,7 +14,7 @@ export async function carregarVagas() {
     }
     return vagas;
   } catch (erro) {
-    status.textContent = "Erro ao carregar vagas. Verifique sua conexao.";
+    status.textContent = "Erro ao carregar vagas. Verifique sua conexão.";
     return null;
   }
 }
