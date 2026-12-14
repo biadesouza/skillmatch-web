@@ -115,7 +115,7 @@ Não implementei os itens bônus (filtro, tema, deploy e geolocalização) para 
 Links da entrega
 •	Repositório: https://github.com/biadesouza/skillmatch-web
 •	Kanban (Trello público): https://trello.com/b/bv2cLPVG/projeto-skillmatch-web
-•	Vídeo de apresentação (até 7 min): 
+•	Vídeo de apresentação (até 7 min): https://drive.google.com/file/d/1EZQsL3x3MJWFToT6jFij3v_mait9DkTH/view?usp=drive_link
 
 
 
